@@ -36,7 +36,11 @@ public class JunitTestannotations {
 	public static void afterClass() {
      driver.quit();
 	}
-	
+	@Before
+	private void beforeC() {
+		// TODO Auto-generated method stub
+
+	}
 	@Test
 	public void login() throws InterruptedException {
 		WebElement txtEmail = driver.findElement(By.id("email"));
@@ -83,4 +87,5 @@ public class JunitTestannotations {
      File s=screenshot.getScreenshotAs(OutputType.FILE);
      FileUtils.copyFile(s, new File("C:\\Users\\Lenovo\\Pictures\\Screenshots\\Media\\After.png"));
 	}
+	
 }
