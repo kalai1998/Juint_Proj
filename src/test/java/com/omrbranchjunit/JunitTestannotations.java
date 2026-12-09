@@ -32,10 +32,10 @@ public class JunitTestannotations {
 		driver.manage().window().maximize();
 	}
 	
-//	@AfterClass
-//	public static void afterClass() {
-//     driver.quit();
-//	}
+	@AfterClass
+	public static void afterClass() {
+     driver.quit();
+	}
 	
 	@Test
 	public void login() throws InterruptedException {
@@ -56,7 +56,12 @@ public class JunitTestannotations {
 		WebElement btnLogin = driver.findElement(By.xpath("//button[@value='login']"));
 		btnLogin.click();
 		
-
+		WebElement btnTextErromsg = driver.findElement(By.xpath("//b[contains(text(),'User does not exist')]"));
+		String required = btnTextErromsg.getText();
+		
+		boolean contains = required.contains("User");
+		Assert.assertTrue("Verify after login error msg", contains);	
+		
 		Thread.sleep(2000);
         WebElement greetMsg = driver.findElement(By.xpath("//a[@data-testid = 'username']"));
         String text = greetMsg.getText();
