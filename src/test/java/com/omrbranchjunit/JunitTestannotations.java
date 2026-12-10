@@ -21,7 +21,7 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 
 
 
-public class JunitTestannotations {
+public class JunitTestannotations extends BaseClass {
 
 	static WebDriver driver;
 	
