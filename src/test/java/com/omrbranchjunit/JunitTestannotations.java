@@ -37,10 +37,10 @@ public class JunitTestannotations {
      driver.quit();
 	}
 	@Before
-	private void beforeC() {
+	private void beforeClasses() {
 		// TODO Auto-generated method stub
-
-	}
+		}
+	
 	@Test
 	public void login() throws InterruptedException {
 		WebElement txtEmail = driver.findElement(By.id("email"));
