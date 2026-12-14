@@ -8,7 +8,7 @@ import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.ui.Select;
 
 public class BaseClass {
-	
+
 	public static WebDriver driver;
     Actions actions;
 
@@ -174,6 +174,7 @@ public class BaseClass {
                actions.contextClick(element).perform();
                return element;
 			}
+
               private void projJunit() {
 				// TODO Auto-generated method stub
 
@@ -182,5 +183,6 @@ public class BaseClass {
 				// TODO Auto-generated method stub
 
 			}
+
 
 }
