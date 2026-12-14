@@ -184,5 +184,8 @@ public class BaseClass {
 
 			}
 
+             private void goodsoulGemini() {
+				// TODO Auto-generated method stub
 
+			}
 }
