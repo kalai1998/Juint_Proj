@@ -183,9 +183,15 @@ public class BaseClass {
 				// TODO Auto-generated method stub
 
 			}
+             private void geminiIsthere() {
+				// TODO Auto-generated method stub
+
+			}
+
 
              private void goodsoulGemini() {
 				// TODO Auto-generated method stub
 
 			}
+
 }
