@@ -36,10 +36,7 @@ public class JunitTestannotations extends BaseClass {
 	public static void afterClass() {
      driver.quit();
 	}
-	@Before
-	private void beforeClasses() {
-		// TODO Auto-generated method stub
-		}
+	
 	
 	@Test
 	public void login() throws InterruptedException {
