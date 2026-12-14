@@ -174,5 +174,15 @@ public class BaseClass {
                actions.contextClick(element).perform();
                return element;
 			}
-	
+
+              private void projJunit() {
+				// TODO Auto-generated method stub
+
+			}
+              private void mergeToMaster() {
+				// TODO Auto-generated method stub
+
+			}
+
+
 }
