@@ -178,5 +178,9 @@ public class BaseClass {
 				// TODO Auto-generated method stub
 
 			}
+              private void mergeToMaster() {
+				// TODO Auto-generated method stub
+
+			}
 
 }
